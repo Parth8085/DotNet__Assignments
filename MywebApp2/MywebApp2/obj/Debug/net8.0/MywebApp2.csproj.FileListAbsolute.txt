@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\bin\Debug\net8.0\MywebApp2.exe
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\bin\Debug\net8.0\MywebApp2.deps.json
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\bin\Debug\net8.0\MywebApp2.runtimeconfig.json
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\bin\Debug\net8.0\MywebApp2.dll
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\bin\Debug\net8.0\MywebApp2.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.AssemblyInfo.cs
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.dll
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\refint\MywebApp2.dll
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\MywebApp2.genruntimeconfig.cache
+C:\Users\IET\Desktop\Parth\Dot Net\MywebApp2\MywebApp2\obj\Debug\net8.0\ref\MywebApp2.dll

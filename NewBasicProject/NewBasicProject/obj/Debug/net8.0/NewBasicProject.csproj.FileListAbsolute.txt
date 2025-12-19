@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\bin\Debug\net8.0\NewBasicProject.exe
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\bin\Debug\net8.0\NewBasicProject.deps.json
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\bin\Debug\net8.0\NewBasicProject.runtimeconfig.json
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\bin\Debug\net8.0\NewBasicProject.dll
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\bin\Debug\net8.0\NewBasicProject.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.AssemblyInfo.cs
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.dll
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\refint\NewBasicProject.dll
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\NewBasicProject.genruntimeconfig.cache
+C:\Users\IET\Desktop\Parth\Dot Net\NewBasicProject\NewBasicProject\obj\Debug\net8.0\ref\NewBasicProject.dll

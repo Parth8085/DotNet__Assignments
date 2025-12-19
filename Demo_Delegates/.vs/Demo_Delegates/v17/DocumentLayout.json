@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{66BABF05-D54D-4261-B8BB-4CF3AED95159}|Demo_Delegates\\Demo_Delegates.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\demo_delegates\\demo_delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66BABF05-D54D-4261-B8BB-4CF3AED95159}|Demo_Delegates\\Demo_Delegates.csproj|solutionrelative:demo_delegates\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BABF05-D54D-4261-B8BB-4CF3AED95159}|Demo_Delegates\\Demo_Delegates.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\demo_delegates\\demo_delegates\\cmath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{66BABF05-D54D-4261-B8BB-4CF3AED95159}|Demo_Delegates\\Demo_Delegates.csproj|solutionrelative:demo_delegates\\cmath.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{66BABF05-D54D-4261-B8BB-4CF3AED95159}|Demo_Delegates\\Demo_Delegates.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\demo_delegates\\demo_delegates\\demo_delegates.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{66BABF05-D54D-4261-B8BB-4CF3AED95159}|Demo_Delegates\\Demo_Delegates.csproj|solutionrelative:demo_delegates\\demo_delegates.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Demo_Delegates",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\Demo_Delegates\\Demo_Delegates.csproj",
+              "RelativeDocumentMoniker": "Demo_Delegates\\Demo_Delegates.csproj",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\Demo_Delegates\\Demo_Delegates.csproj",
+              "RelativeToolTip": "Demo_Delegates\\Demo_Delegates.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T10:17:13.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Cmath.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\Demo_Delegates\\Cmath.cs",
+              "RelativeDocumentMoniker": "Demo_Delegates\\Cmath.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\Demo_Delegates\\Cmath.cs",
+              "RelativeToolTip": "Demo_Delegates\\Cmath.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAcwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:15:56.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\Demo_Delegates\\Program.cs",
+              "RelativeDocumentMoniker": "Demo_Delegates\\Program.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Demo_Delegates\\Demo_Delegates\\Program.cs*",
+              "RelativeToolTip": "Demo_Delegates\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T08:59:19.39Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

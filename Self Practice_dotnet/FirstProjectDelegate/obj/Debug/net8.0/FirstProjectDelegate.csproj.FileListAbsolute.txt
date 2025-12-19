@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\bin\Debug\net8.0\FirstProjectDelegate.exe
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\bin\Debug\net8.0\FirstProjectDelegate.deps.json
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\bin\Debug\net8.0\FirstProjectDelegate.runtimeconfig.json
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\bin\Debug\net8.0\FirstProjectDelegate.dll
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\bin\Debug\net8.0\FirstProjectDelegate.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.AssemblyInfo.cs
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.dll
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\refint\FirstProjectDelegate.dll
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\FirstProjectDelegate.genruntimeconfig.cache
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\FirstProjectDelegate\obj\Debug\net8.0\ref\FirstProjectDelegate.dll

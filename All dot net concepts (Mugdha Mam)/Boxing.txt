@@ -1,0 +1,9 @@
+
+this is very important concept of boxing and autoboxing
+object element = objs[i];// value in object form
+            ////    Type type = element.GetType(); // type in Type form
+            ////    //Console.WriteLine(type.ToString()); // type in string form
+            ////    if (type.ToString() == "System.Int32")
+            ////    {
+            ////        int j = Convert.ToInt32(element); // Unboxing
+            ////        Console.WriteLine($"Value = {j}, Type = {type.ToString()}");

@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\bin\Debug\net8.0\MyWebProject.exe
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\bin\Debug\net8.0\MyWebProject.deps.json
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\bin\Debug\net8.0\MyWebProject.runtimeconfig.json
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\bin\Debug\net8.0\MyWebProject.dll
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\bin\Debug\net8.0\MyWebProject.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.AssemblyInfo.cs
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.dll
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\refint\MyWebProject.dll
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\MyWebProject.genruntimeconfig.cache
+C:\Users\IET\Desktop\Parth\Dot Net\MyWebProject\MyWebProject\obj\Debug\net8.0\ref\MyWebProject.dll

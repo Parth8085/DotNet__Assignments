@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\15Demo_CMathLib\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8CCE4EE3-6111-4A2B-98EB-70C6EF9EB974}|15Demo_CMathLib\\15Demo_CMathLib.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\15demo_cmathlib\\15demo_cmathlib\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8CCE4EE3-6111-4A2B-98EB-70C6EF9EB974}|15Demo_CMathLib\\15Demo_CMathLib.csproj|solutionrelative:15demo_cmathlib\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8CCE4EE3-6111-4A2B-98EB-70C6EF9EB974}|15Demo_CMathLib\\15Demo_CMathLib.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\15demo_cmathlib\\15demo_cmathlib\\15demo_cmathlib.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8CCE4EE3-6111-4A2B-98EB-70C6EF9EB974}|15Demo_CMathLib\\15Demo_CMathLib.csproj|solutionrelative:15demo_cmathlib\\15demo_cmathlib.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "15Demo_CMathLib",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\15Demo_CMathLib\\15Demo_CMathLib\\15Demo_CMathLib.csproj",
+              "RelativeDocumentMoniker": "15Demo_CMathLib\\15Demo_CMathLib.csproj",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\15Demo_CMathLib\\15Demo_CMathLib\\15Demo_CMathLib.csproj",
+              "RelativeToolTip": "15Demo_CMathLib\\15Demo_CMathLib.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-18T10:18:37.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\15Demo_CMathLib\\15Demo_CMathLib\\Program.cs",
+              "RelativeDocumentMoniker": "15Demo_CMathLib\\Program.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\15Demo_CMathLib\\15Demo_CMathLib\\Program.cs",
+              "RelativeToolTip": "15Demo_CMathLib\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T10:18:24.341Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

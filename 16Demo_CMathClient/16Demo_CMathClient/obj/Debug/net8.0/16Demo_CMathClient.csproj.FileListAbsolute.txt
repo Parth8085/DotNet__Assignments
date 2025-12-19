@@ -1,0 +1,4 @@
+C:\Users\IET\Desktop\Parth\Dot Net\16Demo_CMathClient\16Demo_CMathClient\obj\Debug\net8.0\16Demo_CMathClient.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\Parth\Dot Net\16Demo_CMathClient\16Demo_CMathClient\obj\Debug\net8.0\16Demo_CMathClient.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\16Demo_CMathClient\16Demo_CMathClient\obj\Debug\net8.0\16Demo_CMathClient.AssemblyInfo.cs
+C:\Users\IET\Desktop\Parth\Dot Net\16Demo_CMathClient\16Demo_CMathClient\obj\Debug\net8.0\16Demo_CMathClient.csproj.CoreCompileInputs.cache

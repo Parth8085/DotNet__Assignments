@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Self Practice_dotnet\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE61663B-F626-4D27-B2ED-AE79E286967B}|CollectionsPractice\\CollectionsPractice.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\self practice_dotnet\\collectionspractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE61663B-F626-4D27-B2ED-AE79E286967B}|CollectionsPractice\\CollectionsPractice.csproj|solutionrelative:collectionspractice\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Self Practice_dotnet\\CollectionsPractice\\Program.cs",
+              "RelativeDocumentMoniker": "CollectionsPractice\\Program.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\Self Practice_dotnet\\CollectionsPractice\\Program.cs",
+              "RelativeToolTip": "CollectionsPractice\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T14:14:34.578Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

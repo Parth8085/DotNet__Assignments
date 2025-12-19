@@ -1,0 +1,14 @@
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\bin\Debug\net8.0\CollectionsPractice.exe
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\bin\Debug\net8.0\CollectionsPractice.deps.json
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\bin\Debug\net8.0\CollectionsPractice.runtimeconfig.json
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\bin\Debug\net8.0\CollectionsPractice.dll
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\bin\Debug\net8.0\CollectionsPractice.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.AssemblyInfoInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.AssemblyInfo.cs
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.csproj.CoreCompileInputs.cache
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.dll
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\refint\CollectionsPractice.dll
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.pdb
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\CollectionsPractice.genruntimeconfig.cache
+C:\Users\IET\Desktop\Parth\Dot Net\Self Practice_dotnet\CollectionsPractice\obj\Debug\net8.0\ref\CollectionsPractice.dll

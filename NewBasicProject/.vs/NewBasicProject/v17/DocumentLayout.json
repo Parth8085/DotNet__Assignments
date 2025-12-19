@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\newbasicproject\\newbasicproject\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|solutionrelative:newbasicproject\\account.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\newbasicproject\\newbasicproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|solutionrelative:newbasicproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\newbasicproject\\newbasicproject\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|solutionrelative:newbasicproject\\loginmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|c:\\users\\iet\\desktop\\parth\\dot net\\newbasicproject\\newbasicproject\\atmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC002761-A85A-4839-99C5-1912B246B10A}|NewBasicProject\\NewBasicProject.csproj|solutionrelative:newbasicproject\\atmcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginManager.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\LoginManager.cs",
+              "RelativeDocumentMoniker": "NewBasicProject\\LoginManager.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\LoginManager.cs",
+              "RelativeToolTip": "NewBasicProject\\LoginManager.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAQwBkAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:18:16.783Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Account.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\Account.cs",
+              "RelativeDocumentMoniker": "NewBasicProject\\Account.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\Account.cs",
+              "RelativeToolTip": "NewBasicProject\\Account.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAIwC0AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T10:32:40.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ATMController.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\ATMController.cs",
+              "RelativeDocumentMoniker": "NewBasicProject\\ATMController.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\ATMController.cs",
+              "RelativeToolTip": "NewBasicProject\\ATMController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAqwB0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:58:23.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\Program.cs",
+              "RelativeDocumentMoniker": "NewBasicProject\\Program.cs",
+              "ToolTip": "C:\\Users\\IET\\Desktop\\Parth\\Dot Net\\NewBasicProject\\NewBasicProject\\Program.cs",
+              "RelativeToolTip": "NewBasicProject\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:03:57.726Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
